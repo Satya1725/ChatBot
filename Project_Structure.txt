@@ -1,0 +1,15 @@
+my-chatbot/
+├── app/
+│   ├── layout.tsx
+│   ├── page.tsx
+│   └── api/
+│       └── chat/
+│           └── route.ts
+├── components/
+│   ├── ChatWindow.tsx
+│   ├── MessageBubble.tsx
+│   └── ChatInput.tsx
+├── lib/
+│   └── types.ts
+├── .env.local
+└── package.json
